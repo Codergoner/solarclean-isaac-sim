@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="790" viewBox="0 0 1100 790">
+<rect width="1100" height="790" fill="#f3f7fb"/>
+<style>text{font-family:Arial,sans-serif;fill:#173148}.title{font-size:26px;font-weight:700}.subtitle{font-size:14px}.label{font-size:13px}.small{font-size:12px}.charttitle{font-size:17px;font-weight:700}</style>
+<text x="36" y="45" class="title">SolarClean controller validation</text>
+<text x="36" y="73" class="subtitle">Controller-only · uncalibrated proxy models · no Isaac physics measurements</text>
+<text x="90" y="117" class="charttitle" text-anchor="start">Brush command</text>
+<line x1="90" y1="330" x2="520" y2="330" stroke="#d6e0e9"/>
+<text x="82" y="334" class="small" text-anchor="end">0</text>
+<line x1="90" y1="235" x2="520" y2="235" stroke="#d6e0e9"/>
+<text x="82" y="239" class="small" text-anchor="end">50</text>
+<line x1="90" y1="140" x2="520" y2="140" stroke="#d6e0e9"/>
+<text x="82" y="144" class="small" text-anchor="end">100</text>
+<text x="90" y="350" class="small" text-anchor="middle">0</text>
+<text x="197.5" y="350" class="small" text-anchor="middle">25</text>
+<text x="305" y="350" class="small" text-anchor="middle">50</text>
+<text x="412.5" y="350" class="small" text-anchor="middle">75</text>
+<text x="520" y="350" class="small" text-anchor="middle">100</text>
+<polyline points="90.00,299.27 111.50,299.27 133.00,299.27 154.50,299.27 176.00,299.27 197.50,299.27 219.00,279.33 240.50,263.39 262.00,249.31 283.50,235.00 305.00,235.00 326.50,235.00 348.00,220.69 369.50,206.61 391.00,190.67 412.50,170.73 434.00,170.73 455.50,170.73 477.00,170.73 498.50,170.73 520.00,170.73" fill="none" stroke="#157c78" stroke-width="3"/>
+<text x="305" y="373" class="label" text-anchor="middle">Dust index (B = 80%, T = 30°C)</text>
+<text x="90" y="135" class="small" text-anchor="start">%</text>
+<text x="615" y="117" class="charttitle" text-anchor="start">Travel speed command</text>
+<line x1="615" y1="330" x2="1045" y2="330" stroke="#d6e0e9"/>
+<text x="607" y="334" class="small" text-anchor="end">0</text>
+<line x1="615" y1="235" x2="1045" y2="235" stroke="#d6e0e9"/>
+<text x="607" y="239" class="small" text-anchor="end">0.15</text>
+<line x1="615" y1="140" x2="1045" y2="140" stroke="#d6e0e9"/>
+<text x="607" y="144" class="small" text-anchor="end">0.3</text>
+<text x="615" y="350" class="small" text-anchor="middle">0</text>
+<text x="722.5" y="350" class="small" text-anchor="middle">25</text>
+<text x="830" y="350" class="small" text-anchor="middle">50</text>
+<text x="937.5" y="350" class="small" text-anchor="middle">75</text>
+<text x="1045" y="350" class="small" text-anchor="middle">100</text>
+<polyline points="615.00,160.48 636.50,160.48 658.00,160.48 679.50,160.48 701.00,160.48 722.50,160.48 744.00,180.17 765.50,192.70 787.00,202.11 808.50,209.67 830.00,209.67 851.50,209.67 873.00,233.85 894.50,252.07 916.00,268.43 937.50,283.20 959.00,283.20 980.50,283.20 1002.00,283.20 1023.50,283.20 1045.00,283.20" fill="none" stroke="#4275ba" stroke-width="3"/>
+<text x="830" y="373" class="label" text-anchor="middle">Dust index (B = 80%, T = 30°C)</text>
+<text x="615" y="135" class="small" text-anchor="start">m/s</text>
+<rect x="80" y="404" width="15" height="15" rx="3" fill="#157c78"/>
+<text x="104" y="417" class="label" text-anchor="start">SolarClean fuzzy</text>
+<rect x="415" y="404" width="15" height="15" rx="3" fill="#4275ba"/>
+<text x="439" y="417" class="label" text-anchor="start">Fixed moderate</text>
+<rect x="750" y="404" width="15" height="15" rx="3" fill="#ba7c31"/>
+<text x="774" y="417" class="label" text-anchor="start">Fixed intensive</text>
+<text x="80" y="460" class="charttitle" text-anchor="start">Energy proxy (Wh)</text>
+<line x1="80" y1="670.0" x2="330.0" y2="670.0" stroke="#aebecb"/>
+<rect x="93.00" y="571.92" width="57" height="98.08" rx="4" fill="#157c78"/>
+<text x="121.5" y="563.925" class="label" text-anchor="middle">0.513</text>
+<text x="121.5" y="692" class="small" text-anchor="middle">Fuzzy</text>
+<rect x="176.00" y="571.70" width="57" height="98.30" rx="4" fill="#4275ba"/>
+<text x="204.5" y="563.697" class="label" text-anchor="middle">0.514</text>
+<text x="204.5" y="692" class="small" text-anchor="middle">Moderate</text>
+<rect x="259.00" y="517.46" width="57" height="152.54" rx="4" fill="#ba7c31"/>
+<text x="287.5" y="509.458" class="label" text-anchor="middle">0.797</text>
+<text x="287.5" y="692" class="small" text-anchor="middle">Intensive</text>
+<text x="425" y="460" class="charttitle" text-anchor="start">Dust-index removed (proxy)</text>
+<line x1="425" y1="670.0" x2="675.0" y2="670.0" stroke="#aebecb"/>
+<rect x="438.00" y="550.79" width="57" height="119.21" rx="4" fill="#157c78"/>
+<text x="466.5" y="542.786" class="label" text-anchor="middle">185.6</text>
+<text x="466.5" y="692" class="small" text-anchor="middle">Fuzzy</text>
+<rect x="521.00" y="531.26" width="57" height="138.74" rx="4" fill="#4275ba"/>
+<text x="549.5" y="523.261" class="label" text-anchor="middle">216.0</text>
+<text x="549.5" y="692" class="small" text-anchor="middle">Moderate</text>
+<rect x="604.00" y="517.46" width="57" height="152.54" rx="4" fill="#ba7c31"/>
+<text x="632.5" y="509.458" class="label" text-anchor="middle">237.5</text>
+<text x="632.5" y="692" class="small" text-anchor="middle">Intensive</text>
+<text x="770" y="460" class="charttitle" text-anchor="start">Traversal duration (s)</text>
+<line x1="770" y1="670.0" x2="1020.0" y2="670.0" stroke="#aebecb"/>
+<rect x="783.00" y="557.08" width="57" height="112.92" rx="4" fill="#157c78"/>
+<text x="811.5" y="549.079" class="label" text-anchor="middle">44.4</text>
+<text x="811.5" y="692" class="small" text-anchor="middle">Fuzzy</text>
+<rect x="866.00" y="574.66" width="57" height="95.34" rx="4" fill="#4275ba"/>
+<text x="894.5" y="566.661" class="label" text-anchor="middle">37.5</text>
+<text x="894.5" y="692" class="small" text-anchor="middle">Moderate</text>
+<rect x="949.00" y="517.46" width="57" height="152.54" rx="4" fill="#ba7c31"/>
+<text x="977.5" y="509.458" class="label" text-anchor="middle">60.0</text>
+<text x="977.5" y="692" class="small" text-anchor="middle">Intensive</text>
+<text x="36" y="743" class="subtitle" text-anchor="start">Six 1-m zones: initial dust = [5, 20, 35, 55, 75, 90]. Same conditions for every policy.</text>
+<text x="36" y="766" class="subtitle" text-anchor="start">Proxy results show policy trade-offs; they do not establish measured energy savings or cleaning performance.</text>
+</svg>

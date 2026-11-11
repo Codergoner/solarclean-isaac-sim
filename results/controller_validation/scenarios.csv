@@ -1,0 +1,8 @@
+backend,calibration,scenario,dust_index,battery_percent,temperature_c,brush_percent,speed_mps,safety_interlock
+controller_only,uncalibrated,Light soiling,10.0,90.0,28.0,15.529617304492511,0.26895374220374224,False
+controller_only,uncalibrated,Medium soiling,50.0,70.0,42.0,50.0,0.19,False
+controller_only,uncalibrated,Heavy soiling,90.0,90.0,28.0,84.4703826955075,0.07185686015831134,False
+controller_only,uncalibrated,Hot panel,85.0,90.0,51.0,63.01954441192755,0.07814671737389911,False
+controller_only,uncalibrated,Low battery,85.0,25.0,30.0,50.0,0.07388892546827529,False
+controller_only,uncalibrated,Temperature stop,80.0,90.0,60.0,0.0,0.0,True
+controller_only,uncalibrated,Battery stop,80.0,12.0,30.0,0.0,0.0,True

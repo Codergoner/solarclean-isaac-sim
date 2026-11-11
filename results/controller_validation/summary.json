@@ -1,0 +1,68 @@
+{
+  "backend": "controller_only",
+  "calibration": "uncalibrated",
+  "description": "Controller-only calculations with uncalibrated cleaning and energy proxies.",
+  "experiment": {
+    "battery_percent": 80.0,
+    "fixed_commands": {
+      "fixed_intensive": {
+        "brush_percent": 85.0,
+        "speed_mps": 0.1
+      },
+      "fixed_moderate": {
+        "brush_percent": 80.0,
+        "speed_mps": 0.16
+      }
+    },
+    "heavy_zone_minimum_initial_dust_index": 75.0,
+    "initial_dust_profile": [
+      5.0,
+      20.0,
+      35.0,
+      55.0,
+      75.0,
+      90.0
+    ],
+    "temperature_c": 30.0,
+    "zone_length_m": 1.0
+  },
+  "fuzzy_energy_proxy_reduction_vs_fixed_intensive_percent": 35.706177165297824,
+  "limitations": [
+    "No Isaac physics scene is run by this evaluation.",
+    "Dust removal and electrical energy are hypothetical application-level proxies.",
+    "Results do not establish measured performance, field savings, or a universal advantage.",
+    "Traversal time is length / commanded speed, without acceleration or contact effects."
+  ],
+  "physics_simulation_executed": false,
+  "policies": {
+    "fixed_intensive": {
+      "duration_s": 60.0,
+      "energy_proxy_wh": 0.7974305555555554,
+      "heavy_zone_removed_dust_index_proxy": 139.95268486170605,
+      "label": "Fixed intensive",
+      "remaining_dust_index_proxy": 42.5045347801352,
+      "removed_dust_index_proxy": 237.4954652198648
+    },
+    "fixed_moderate": {
+      "duration_s": 37.5,
+      "energy_proxy_wh": 0.513888888888889,
+      "heavy_zone_removed_dust_index_proxy": 127.28816961917553,
+      "label": "Fixed moderate",
+      "remaining_dust_index_proxy": 63.995833373520306,
+      "removed_dust_index_proxy": 216.0041666264797
+    },
+    "fuzzy": {
+      "duration_s": 44.415604462323145,
+      "energy_proxy_wh": 0.5126985886186701,
+      "heavy_zone_removed_dust_index_proxy": 138.98346921584917,
+      "label": "SolarClean fuzzy",
+      "remaining_dust_index_proxy": 94.39425753937591,
+      "removed_dust_index_proxy": 185.60574246062407
+    }
+  },
+  "proxy_models": {
+    "duration_s": "length / commanded speed",
+    "energy_wh": "(12 + 30*(V/0.30)^2 + 45*(U/100)^2) * length/(3600*V); zero at stopped travel",
+    "removed_dust_index": "D * min(0.92 * sqrt(U/100) * min(1, 0.15/V), 0.99); zero at stopped brush/travel"
+  }
+}
